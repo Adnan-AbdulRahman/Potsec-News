@@ -1,0 +1,39 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "goil-plc",
+          "appId": "1:478273669259:android:70b96431fd59b18d21ec8e",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "goil-plc",
+          "configurations": {
+            "android": "1:478273669259:android:70b96431fd59b18d21ec8e",
+            "ios": "1:478273669259:ios:9b4314cad94f83ee21ec8e",
+            "macos": "1:478273669259:ios:9b4314cad94f83ee21ec8e",
+            "web": "1:478273669259:web:76f548ef395b2d0821ec8e",
+            "windows": "1:478273669259:web:20ca8ee8b99b342e21ec8e"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
